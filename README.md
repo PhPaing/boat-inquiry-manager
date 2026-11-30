@@ -19,4 +19,4 @@ All boats, prices, and customers are fictional.
 
 Deploys to Netlify as is (build command `npm run build`, publish directory `dist`).
 
-Live demo: https://YOUR-SITE-NAME.netlify.app
+Live demo: https://boat-inquiry-demo.netlify.app/
