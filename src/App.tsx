@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState } from "react";
 import Finder from "./Finder";
 import Admin from "./Admin";
-import { seed } from "./data";
+import { BOATS, LOCS, seed } from "./data";
 import { useInquiries } from "./useInquiries";
 
 const getView = () => (location.hash === "#admin" ? "admin" : "finder");
@@ -28,16 +28,22 @@ export default function App() {
     <>
       <div className="note">Concept demo with fictional boats, prices and customers. Not the official Thai Boat Party site.</div>
       <div className="wrap">
-        <header>
-          <h1>
-            Boat inquiry &amp; quote manager
-            <small>Guests find a boat and ask for a quote. Staff track every inquiry to confirmation.</small>
-          </h1>
+        <div className="top">
+          <div className="logo"><b>⛵</b>BoatQuote</div>
           <nav aria-label="Views">
             <a href="#finder" aria-current={view === "finder" ? "page" : undefined}>Find a boat</a>
             <a href="#admin" aria-current={view === "admin" ? "page" : undefined}>Inquiries</a>
           </nav>
-        </header>
+        </div>
+        {view === "finder" && (
+          <section className="hero">
+            <div className="sun" />
+            <h1>Find the perfect boat for your party</h1>
+            <p>Filter by guests, location and budget, then get a quote estimate in seconds.</p>
+            <div className="pills"><span>{BOATS.length} boats</span><span>{LOCS.length} destinations</span><span>Instant estimate</span></div>
+            <svg className="wave" viewBox="0 0 1200 60" preserveAspectRatio="none" aria-hidden="true"><path d="M0 30q150-40 300 0t300 0 300 0 300 0v30H0z" fill="#fff7ec" /></svg>
+          </section>
+        )}
         <main>
           {view === "finder" ? (
             <Finder
