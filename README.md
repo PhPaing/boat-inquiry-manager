@@ -5,6 +5,7 @@ A web app concept for a boat-party event company, built around one question: wha
 **Live demo:** <https://boat-inquiry-demo.netlify.app/>
 
 ![Find a boat view](documents/finder.png)
+![Request a Quote](documents/quote-drawer.png)
 ![Inquiries pipeline view](documents/inquiries.png)
 
 > This is a concept project with fictional boats, prices and customers. It is not affiliated with or a replacement for any company's real website.
