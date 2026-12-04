@@ -12,7 +12,7 @@ A web app concept for a boat-party event company, built around one question: wha
 
 ## Features
 
-**Guest view (Find a boat)**
+**Guest view (Find a boat)**q
 
 - Filter 10 sample boats by guests, location, event type and maximum budget
 - Results update live and are sorted by price
